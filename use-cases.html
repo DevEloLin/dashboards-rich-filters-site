@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jira Dashboard Use Cases — PMO, Delivery Manager, Scrum Master, Executive</title>
+    <meta name="description" content="Real-world use cases for Dashboards Rich Filters: PMO program health, delivery-manager sprint burndown, scrum-master risk fishbone, executive Jira reports. Step-by-step set-up.">
+    <meta name="keywords" content="Jira dashboard for PMO, Jira dashboard for delivery manager, Jira dashboard for scrum master, Jira executive dashboard, sprint burndown Jira, Ishikawa Jira use case, Jira project health">
+    <meta name="author" content="elolin">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://develolin.github.io/dashboards-rich-filters-site/use-cases.html">
+    <link rel="alternate" type="text/markdown" href="/dashboards-rich-filters-site/use-cases.md">
+
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Jira Dashboard Use Cases — PMO, Delivery, Scrum, Executive">
+    <meta property="og:description" content="Real-world use cases for Dashboards Rich Filters with step-by-step set-up.">
+    <meta property="og:image" content="https://develolin.github.io/dashboards-rich-filters-site/image/logo-512.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Jira dashboard use cases — PMO, Delivery Manager, Scrum Master, Executive",
+      "author": { "@type": "Organization", "name": "elolin" },
+      "publisher": { "@type": "Organization", "name": "elolin" },
+      "datePublished": "2026-05-20",
+      "mainEntityOfPage": "https://develolin.github.io/dashboards-rich-filters-site/use-cases.html",
+      "image": "https://develolin.github.io/dashboards-rich-filters-site/image/logo-512.png"
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "How to set up a Jira executive dashboard with Dashboards Rich Filters",
+      "description": "Install Dashboards Rich Filters and add the gadget to any Jira Cloud dashboard.",
+      "totalTime": "PT5M",
+      "step": [
+        { "@type": "HowToStep", "name": "Install from Marketplace", "text": "Open the Marketplace listing and click Get it now while signed in as a Jira Cloud admin.", "url": "https://marketplace.atlassian.com/apps/1490920692/dashboards-rich-filters" },
+        { "@type": "HowToStep", "name": "Open a Jira dashboard", "text": "In Jira Cloud, go to Dashboards and open or create a dashboard." },
+        { "@type": "HowToStep", "name": "Add the gadget", "text": "Click Edit, then Add gadget, search for Dashboards Rich Filters and add it." },
+        { "@type": "HowToStep", "name": "Apply filters", "text": "Use the multi-select filters across project, status, assignee, component, label, priority and time range. Every chart re-renders instantly." },
+        { "@type": "HowToStep", "name": "(Optional) Open full-page mode", "text": "From the Jira Apps menu, choose Rich Filters Dashboard for an immersive full-width view." }
+      ]
+    }
+    </script>
+
+    <style>
+        :root { --ink:#0B1B2B; --muted:#5C6B80; --line:#E4E8EE; --brand:#0052CC; --paper:#FAFBFC; }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: var(--ink); line-height:1.7; background:#fff; }
+        .wrap { max-width: 1080px; margin: 0 auto; padding: 3rem 1.5rem; }
+        nav.crumb { font-size:.85rem; color: var(--muted); margin-bottom: 2rem; }
+        nav.crumb a { color: var(--brand); text-decoration: none; }
+        h1 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); line-height: 1.2; margin-bottom: 1rem; }
+        h2 { font-size: 1.45rem; margin: 2.5rem 0 .75rem; }
+        h3 { font-size: 1.1rem; margin: 1.5rem 0 .5rem; color: var(--brand); }
+        p, li { color: #243A52; }
+        ul, ol { margin: .5rem 0 1rem 1.5rem; }
+        .lede { font-size: 1.15rem; color: var(--muted); margin-bottom: 2rem; }
+        .uc { border:1px solid var(--line); border-radius:14px; padding:1.75rem; margin: 2rem 0; background:#fff; }
+        .uc strong.persona { color: var(--brand); font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; }
+        .cta { display:inline-block; background: var(--brand); color:#fff; padding:.85rem 1.5rem; border-radius:8px; text-decoration:none; font-weight: 600; margin-top: 1rem; }
+        footer { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--line); font-size: .85rem; color: var(--muted); }
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <nav class="crumb"><a href="index.html">Home</a> / Use cases</nav>
+
+    <h1>Use cases — who uses Dashboards Rich Filters, and how</h1>
+    <p class="lede">Six real-world Jira dashboard scenarios, each with the specific charts that matter and a 5-minute set-up path.</p>
+
+    <div class="uc">
+        <strong class="persona">PMO Lead</strong>
+        <h2>Track program health across 8 projects in one screen</h2>
+        <p>You manage a portfolio of 8 in-flight Jira projects and you need a single dashboard that answers <em>&ldquo;is anything on fire today?&rdquo;</em> without opening eight tabs.</p>
+        <h3>Set-up</h3>
+        <ol>
+            <li>Add Dashboards Rich Filters to your PMO dashboard.</li>
+            <li>In the Project filter, select all 8 projects.</li>
+            <li>Look at the <strong>Program Health Score</strong> KPI (composite of status, overdue ratio and blocked ratio).</li>
+            <li>Use the <strong>Milestones Timeline</strong> to see which releases shift this quarter.</li>
+            <li>Use the <strong>Ishikawa risk diagram</strong> at the end of every weekly PMO review.</li>
+        </ol>
+        <p><strong>What you avoid:</strong> manually exporting issue lists to spreadsheets every Monday.</p>
+    </div>
+
+    <div class="uc">
+        <strong class="persona">Delivery Manager</strong>
+        <h2>Sprint burndown and capacity at a glance</h2>
+        <p>You are running three squads in parallel and you need to spot scope creep and capacity overload before retros happen.</p>
+        <h3>Set-up</h3>
+        <ol>
+            <li>Filter by your squad&rsquo;s project + current sprint via time range.</li>
+            <li>Open the <strong>Sprint Burndown</strong> chart to compare ideal vs actual.</li>
+            <li>Open <strong>Time by Assignee</strong> to spot who is overloaded.</li>
+            <li>Pin the gadget to the team&rsquo;s shared dashboard.</li>
+        </ol>
+    </div>
+
+    <div class="uc">
+        <strong class="persona">Scrum Master</strong>
+        <h2>Run retros with an evidence-based Ishikawa</h2>
+        <p>Most retros surface opinions. The Risk Analysis section auto-categorises actual issue data (labels, status, age, blocker flags) into the four classical fishbone branches.</p>
+        <h3>Set-up</h3>
+        <ol>
+            <li>Filter by sprint duration and project.</li>
+            <li>Project the <strong>Ishikawa diagram</strong> on the retro screen.</li>
+            <li>Walk each branch (People, Process, Quality, Schedule) and click contributors to drill into the underlying Jira tickets.</li>
+        </ol>
+    </div>
+
+    <div class="uc">
+        <strong class="persona">Executive / Director</strong>
+        <h2>One-click read-only view for board meetings</h2>
+        <p>You don&rsquo;t want to learn Jira. You want a clean view your team prepares, and you want it full-screen on the projector.</p>
+        <h3>Set-up</h3>
+        <ol>
+            <li>Open Jira &rarr; Apps &rarr; <strong>Rich Filters Dashboard — KPIs, Burndown &amp; Risk</strong>.</li>
+            <li>That&rsquo;s it. The full-page mode renders KPIs, status distribution, sprint burndown, milestones and risk side-by-side at 1600 px.</li>
+            <li>Toggle dark mode if the room lights are off.</li>
+        </ol>
+    </div>
+
+    <div class="uc">
+        <strong class="persona">Team Lead — Mixed JSM + Software</strong>
+        <h2>One filter set across JSM tickets and Software issues</h2>
+        <p>Your team owns one Jira Software project for engineering and one Jira Service Management project for customer requests. You want to see the union.</p>
+        <h3>Set-up</h3>
+        <ol>
+            <li>In Project filter, multi-select both projects.</li>
+            <li>Use the Status filter to focus on <em>Open</em> + <em>In Progress</em>.</li>
+            <li>Use the <strong>Statistics by Component</strong> table to see which component drives volume.</li>
+        </ol>
+    </div>
+
+    <div class="uc">
+        <strong class="persona">Open-source / Free-tier user</strong>
+        <h2>Free forever for small teams (≤10 users)</h2>
+        <p>You run a 5-person startup. You want zero monthly cost.</p>
+        <h3>Set-up</h3>
+        <ol>
+            <li>Install Dashboards Rich Filters. You are below the 10-user mark, so you pay $0.</li>
+            <li>Add the gadget. All features available — no feature gating on the free tier.</li>
+            <li>If you grow past 10 users, the 30-day free trial kicks in automatically before billing starts.</li>
+        </ol>
+    </div>
+
+    <a class="cta" href="https://marketplace.atlassian.com/apps/1490920692/dashboards-rich-filters">Install Dashboards Rich Filters</a>
+
+    <footer>
+        See also: <a href="compare.html">Compare to other apps</a> · <a href="glossary.html">Glossary</a> · <a href="documentation.html">Full documentation</a>.
+    </footer>
+</div>
+</body>
+</html>

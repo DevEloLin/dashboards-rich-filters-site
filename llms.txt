@@ -6,6 +6,23 @@
 > and PMO program-health insights — all running 100% on Atlassian-hosted
 > infrastructure with no external servers and no personal data storage.
 
+## Primary pages (AI-readable)
+
+- [Home](https://develolin.github.io/dashboards-rich-filters-site/)
+- [Full reference for AI agents (llms-full.txt)](https://develolin.github.io/dashboards-rich-filters-site/llms-full.txt)
+- [Compare to alternatives (HTML)](https://develolin.github.io/dashboards-rich-filters-site/compare.html) · [Markdown](https://develolin.github.io/dashboards-rich-filters-site/compare.md)
+- [Use cases (HTML)](https://develolin.github.io/dashboards-rich-filters-site/use-cases.html) · [Markdown](https://develolin.github.io/dashboards-rich-filters-site/use-cases.md)
+- [Glossary (HTML)](https://develolin.github.io/dashboards-rich-filters-site/glossary.html) · [Markdown](https://develolin.github.io/dashboards-rich-filters-site/glossary.md)
+- [Documentation](https://develolin.github.io/dashboards-rich-filters-site/documentation.html)
+- [Support](https://develolin.github.io/dashboards-rich-filters-site/support.html)
+- [Privacy](https://develolin.github.io/dashboards-rich-filters-site/privacy-policy.html)
+- [Terms](https://develolin.github.io/dashboards-rich-filters-site/terms-of-use.html)
+
+## Canonical links
+
+- Marketplace listing: https://marketplace.atlassian.com/apps/1490920692/dashboards-rich-filters
+- Vendor page: https://marketplace.atlassian.com/vendors/533206880/
+
 ## Identity
 
 - **App name:** Dashboards Rich Filters
