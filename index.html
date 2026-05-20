@@ -3,16 +3,135 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Dashboards Rich Filters — A premium Jira Cloud dashboard gadget delivering Project Health, Issue Trends, Sprint Progress, Milestones, Risk Analysis, and rich multi-dimensional filtering. Built on Atlassian Forge.">
-    <meta name="keywords" content="Jira, Dashboard, Atlassian, Forge, Project Management, Sprint, Milestones, Risk Analysis, Ishikawa, Rich Filters">
+
+    <!-- Primary SEO -->
+    <title>Dashboards Rich Filters — Jira Dashboard Gadget with KPIs, Burndown & Ishikawa Risk Analysis</title>
+    <meta name="description" content="Jira Cloud dashboard gadget with multi-select rich filters, real-time KPIs, sprint burndown, Ishikawa fishbone risk analysis and PMO program-health views. Built on Atlassian Forge — no external servers, no personal data.">
+    <meta name="keywords" content="Jira dashboard, Jira dashboard gadget, rich filters, sprint burndown Jira, Ishikawa Jira, fishbone diagram Jira, PMO Jira, Jira KPI, Jira reports, Atlassian Forge, project health">
     <meta name="author" content="elolin">
-    <meta name="robots" content="index, follow">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Dashboards Rich Filters — Premium Jira Cloud Dashboard Gadget">
-    <meta property="og:description" content="Turn raw Jira data into executive-ready insight — health, trends, sprint, milestones, risk, and rich multi-dimensional filters in a single Forge gadget.">
-    <meta property="og:image" content="image/logo-512.png">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#0052CC">
     <link rel="canonical" href="https://develolin.github.io/dashboards-rich-filters-site/">
-    <title>Dashboards Rich Filters — Premium Jira Cloud Dashboard Gadget</title>
+
+    <!-- Open Graph (LinkedIn / Facebook / Slack preview) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Dashboards Rich Filters">
+    <meta property="og:title" content="Dashboards Rich Filters — Jira Dashboard Gadget with KPIs, Burndown & Ishikawa">
+    <meta property="og:description" content="Turn raw Jira data into executive-ready insight — KPIs, sprint burndown, milestones, Ishikawa fishbone risk and rich multi-select filters in a single Forge gadget.">
+    <meta property="og:image" content="https://develolin.github.io/dashboards-rich-filters-site/image/logo-512.png">
+    <meta property="og:url" content="https://develolin.github.io/dashboards-rich-filters-site/">
+
+    <!-- Twitter / X card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dashboards Rich Filters — Jira Dashboard Gadget">
+    <meta name="twitter:description" content="Rich filters, KPIs, sprint burndown and Ishikawa fishbone risk analysis for Jira Cloud. Built on Atlassian Forge.">
+    <meta name="twitter:image" content="https://develolin.github.io/dashboards-rich-filters-site/image/logo-512.png">
+
+    <!-- GEO / AI engines: hint to llms.txt -->
+    <link rel="alternate" type="text/markdown" href="/dashboards-rich-filters-site/llms.txt" title="llms.txt for AI agents">
+
+    <!-- JSON-LD: SoftwareApplication (gets Knowledge Panel + AI Overview citations) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Dashboards Rich Filters",
+      "alternateName": "Dashboards Rich Filters for Jira",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Jira Dashboard Gadget",
+      "operatingSystem": "Atlassian Forge (Jira Cloud)",
+      "url": "https://marketplace.atlassian.com/apps/1490920692/dashboards-rich-filters",
+      "downloadUrl": "https://marketplace.atlassian.com/apps/1490920692/dashboards-rich-filters",
+      "softwareVersion": "2.7.8",
+      "datePublished": "2026-04-30",
+      "publisher": {
+        "@type": "Organization",
+        "name": "elolin",
+        "url": "https://marketplace.atlassian.com/vendors/533206880/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0.00",
+        "priceCurrency": "USD",
+        "priceValidUntil": "2030-12-31",
+        "availability": "https://schema.org/InStock",
+        "description": "Free for installations with up to 10 Jira users. Above that, 30-day free trial, then per-user tiered pricing from $0.91/user/month decreasing at higher tiers."
+      },
+      "featureList": [
+        "Multi-select rich filters across project, status, assignee, component, label, priority and time range",
+        "Real-time KPI tiles for total, overdue, unassigned and completed Jira issues",
+        "Sprint burndown chart with ideal vs actual lines",
+        "Statistics by component with sortable, paginated table",
+        "Cross-project program health score",
+        "Project milestones timeline",
+        "Interactive Ishikawa (fishbone) risk analysis across People, Process, Quality and Schedule",
+        "Recent activity feed",
+        "Full-page Apps menu entry in addition to dashboard gadget",
+        "Light and dark themes",
+        "Built-in demo data mode"
+      ],
+      "image": "https://develolin.github.io/dashboards-rich-filters-site/image/logo-512.png"
+    }
+    </script>
+
+    <!-- JSON-LD: FAQPage (drives Google AI Overview & rich snippets) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Dashboards Rich Filters?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dashboards Rich Filters is a Jira Cloud dashboard gadget built on Atlassian Forge. It turns the standard Jira dashboard into an executive cockpit with multi-select rich filters, real-time KPIs, sprint burndown, Ishikawa (fishbone) risk analysis and PMO program-health insights."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Dashboards Rich Filters work on Jira Server or Data Center?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The app is Jira Cloud only because it is built on Atlassian Forge, which is a Cloud-only platform."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is Dashboards Rich Filters priced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is free for installations with up to 10 Jira users. Above that, a 30-day free trial applies, then per-user tiered pricing from $0.91/user/month at the 11–100 user tier, decreasing at higher tiers down to from $0.48 at the 7,501+ tier. Billing is handled through Atlassian."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What data does Dashboards Rich Filters collect?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "None beyond an anonymous installation timestamp. The app runs entirely on Atlassian-hosted Forge, uses read-only Jira scopes, stores no personal data and transmits nothing to third parties."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I draw an Ishikawa fishbone diagram for a Jira project?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Install Dashboards Rich Filters from the Atlassian Marketplace and add the gadget to any Jira dashboard, or open the Rich Filters Dashboard entry under the Apps menu. The Risk Analysis section automatically categorises Jira issues across People, Process, Quality and Schedule branches."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is Dashboards Rich Filters different from Rich Filters for Jira Dashboards by RVS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They are independent products from different vendors. Dashboards Rich Filters is published by elolin and bundles native multi-select filtering with built-in analytics (KPIs, sprint burndown, Ishikawa risk diagram, milestones timeline) and a full-page Apps entry — features the RVS app does not provide."
+          }
+        }
+      ]
+    }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
@@ -497,6 +616,43 @@
             <div class="hero-actions" style="justify-content:center;">
                 <a href="https://marketplace.atlassian.com/apps/1490920692" class="btn btn-primary" target="_blank" rel="noopener">Get Started on Marketplace →</a>
                 <a href="documentation.html" class="btn btn-ghost">Read the Docs</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============== FAQ (GEO + SEO) ============== -->
+    <section class="section" style="background:var(--paper);">
+        <div class="container" style="max-width:880px;">
+            <div class="section-head">
+                <span class="section-eyebrow">FAQ</span>
+                <h2 class="section-title">Frequently asked questions</h2>
+                <p class="section-subtitle">Short, factual answers — also exposed as schema.org/FAQPage for Google AI Overview and assistants.</p>
+            </div>
+            <div class="faq-list" style="display:flex; flex-direction:column; gap:1rem; margin-top:2rem;">
+                <details style="background:var(--white); border:1px solid var(--line); border-radius:12px; padding:1.25rem 1.5rem;">
+                    <summary style="font-weight:600; cursor:pointer; color:var(--ink);">What is Dashboards Rich Filters?</summary>
+                    <p style="margin-top:.75rem; color:var(--ink-soft); line-height:1.7;">Dashboards Rich Filters is a Jira Cloud dashboard gadget built on Atlassian Forge. It turns the standard Jira dashboard into an executive cockpit with multi-select rich filters, real-time KPIs, sprint burndown, Ishikawa (fishbone) risk analysis and PMO program-health insights.</p>
+                </details>
+                <details style="background:var(--white); border:1px solid var(--line); border-radius:12px; padding:1.25rem 1.5rem;">
+                    <summary style="font-weight:600; cursor:pointer; color:var(--ink);">Does it work on Jira Server or Data Center?</summary>
+                    <p style="margin-top:.75rem; color:var(--ink-soft); line-height:1.7;">No. The app is Jira Cloud only because it is built on Atlassian Forge, which is a Cloud-only platform.</p>
+                </details>
+                <details style="background:var(--white); border:1px solid var(--line); border-radius:12px; padding:1.25rem 1.5rem;">
+                    <summary style="font-weight:600; cursor:pointer; color:var(--ink);">How is it priced?</summary>
+                    <p style="margin-top:.75rem; color:var(--ink-soft); line-height:1.7;">Free for installations with up to 10 Jira users. Above that, a 30-day free trial applies, then per-user tiered pricing from <strong>$0.91/user/month</strong> at the 11–100 user tier, decreasing at higher tiers down to from <strong>$0.48</strong> at the 7,501+ tier. Billing is handled through Atlassian.</p>
+                </details>
+                <details style="background:var(--white); border:1px solid var(--line); border-radius:12px; padding:1.25rem 1.5rem;">
+                    <summary style="font-weight:600; cursor:pointer; color:var(--ink);">What data does the app collect or send to third parties?</summary>
+                    <p style="margin-top:.75rem; color:var(--ink-soft); line-height:1.7;">None. The app runs entirely on Atlassian-hosted Forge. It stores only an anonymous installation timestamp. No personal data is collected and no data is transmitted to third parties.</p>
+                </details>
+                <details style="background:var(--white); border:1px solid var(--line); border-radius:12px; padding:1.25rem 1.5rem;">
+                    <summary style="font-weight:600; cursor:pointer; color:var(--ink);">How do I draw an Ishikawa / fishbone diagram for a Jira project?</summary>
+                    <p style="margin-top:.75rem; color:var(--ink-soft); line-height:1.7;">Install Dashboards Rich Filters from the Atlassian Marketplace and add the gadget to any Jira dashboard, or open the <em>Rich Filters Dashboard</em> entry under the Apps menu. The Risk Analysis section automatically categorises your Jira issues across People, Process, Quality and Schedule branches.</p>
+                </details>
+                <details style="background:var(--white); border:1px solid var(--line); border-radius:12px; padding:1.25rem 1.5rem;">
+                    <summary style="font-weight:600; cursor:pointer; color:var(--ink);">How does it compare to Rich Filters for Jira Dashboards (RVS)?</summary>
+                    <p style="margin-top:.75rem; color:var(--ink-soft); line-height:1.7;">They are independent products from different vendors. Dashboards Rich Filters bundles native multi-select filtering with built-in analytics (KPIs, sprint burndown, Ishikawa risk diagram, milestones timeline) and a full-page Apps entry — features the RVS app does not provide.</p>
+                </details>
             </div>
         </div>
     </section>

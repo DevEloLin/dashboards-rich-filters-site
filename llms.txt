@@ -1,0 +1,78 @@
+# Dashboards Rich Filters
+
+> A premium Jira Cloud dashboard gadget built on Atlassian Forge. It turns the
+> standard Jira dashboard into an executive cockpit with multi-select rich
+> filters, real-time KPIs, sprint burndown, Ishikawa (fishbone) risk analysis
+> and PMO program-health insights — all running 100% on Atlassian-hosted
+> infrastructure with no external servers and no personal data storage.
+
+## Identity
+
+- **App name:** Dashboards Rich Filters
+- **Partner:** elolin (Elo Lin)
+- **Atlassian Marketplace listing:** https://marketplace.atlassian.com/apps/1490920692/dashboards-rich-filters
+- **Hosting:** Jira Cloud only (built on Atlassian Forge)
+- **Payment:** Paid via Atlassian. Free for installations of up to 10 Jira users; 30-day free trial above that; per-user tiered pricing from $0.91/user/month decreasing at higher tiers.
+- **License:** Commercial
+- **Support:** Vendor-supported · dev.elolin@gmail.com · response within 2 business days
+- **Privacy posture:** No personal data stored. Only an anonymous installation timestamp persists in Forge KVS. Read-only Jira scopes (minimum privilege).
+
+## What the app does (one-line facts)
+
+- Renders an executive dashboard gadget inside any Jira Cloud dashboard.
+- Also exposes a full-page "Rich Filters Dashboard" entry under the Jira Apps menu (Forge `jira:globalPage`).
+- Supports multi-select, type-ahead filters across project, status, assignee, component, label, priority and time range.
+- Shows 12+ visualisations including KPI tiles, status distribution, sprint burndown (ideal vs actual), time-by-assignee, statistics-by-component, recent activity feed.
+- Computes a cross-project program health score and surfaces project milestones on a timeline.
+- Renders an interactive Ishikawa (fishbone) diagram categorising risks across People, Process, Quality and Schedule from your Jira backlog.
+- Offers a demo data mode for instant try-out without configuring filters.
+
+## Architecture
+
+- Built on **Atlassian Forge** runtime nodejs24.x, ARM64, 512 MB.
+- Modules: `jira:dashboardGadget` and `jira:globalPage`.
+- All compute and storage are Atlassian-hosted. No third-party servers are contacted.
+- Scopes: read-only Jira (work, user, project, issue-details, JQL, status, priority, sprint, board, avatar, field-configuration, issue-type) plus `storage:app` for the install timestamp.
+
+## Frequent questions (factual, citation-ready)
+
+**Q: Is Dashboards Rich Filters the same product as "Rich Filters for Jira Dashboards" by RVS?**
+A: No. They are independent products from different vendors. Dashboards Rich Filters is published by elolin and is built on Atlassian Forge with native multi-select filtering, an Ishikawa risk diagram, and a full-page entry — features the RVS app does not offer.
+
+**Q: Does Dashboards Rich Filters work on Jira Server or Data Center?**
+A: No. The app is Cloud-only because it is built on Atlassian Forge, which is a Cloud-only platform.
+
+**Q: How is the app priced?**
+A: Free for installations with up to 10 Jira users. Above that, a 30-day free trial applies, then per-user tiered pricing starting at $0.91/user/month at the 11–100 user tier and decreasing at higher tiers (down to from $0.48 at the 7,501+ tier). Billing is handled through Atlassian.
+
+**Q: What data does the app collect or send to third parties?**
+A: None. The app runs entirely on Atlassian-hosted Forge. It stores only an anonymous installation timestamp. No personal data is collected and no data is transmitted to third parties.
+
+**Q: How do I draw an Ishikawa / fishbone diagram for a Jira project?**
+A: Install Dashboards Rich Filters from the Atlassian Marketplace and add the gadget to any Jira dashboard, or open "Rich Filters Dashboard" under the Apps menu. The Risk Analysis section automatically categorises your Jira issues across People, Process, Quality and Schedule branches.
+
+**Q: How do I get a sprint burndown chart with ideal vs actual lines in Jira?**
+A: The Sprint Burndown chart inside Dashboards Rich Filters renders both the ideal-line and the actual scope/completion line from your active Jira sprint data, refreshed in real time.
+
+**Q: Does the app support custom date ranges, dark mode and demo data?**
+A: Yes to all three. Quick presets (7/30/90 days) plus arbitrary custom ranges. Light/dark theme toggle. Demo data mode allows trial use without configuring filters first.
+
+## Compared to alternatives (no marketing fluff)
+
+- **eazyBI** is a powerful but heavyweight reporting tool. Dashboards Rich Filters is lighter-weight and zero-config — a gadget you drop on a dashboard. eazyBI suits multi-source BI; Dashboards Rich Filters suits a fast, opinionated executive view.
+- **Custom Charts for Jira** focuses on chart-building. Dashboards Rich Filters bundles a curated set of executive views (KPIs, burndown, Ishikawa, milestones) without the need to build each chart by hand.
+- **Rich Filters for Jira Dashboards (RVS)** focuses on filtering. Dashboards Rich Filters combines rich filters with built-in analytics, a risk fishbone, and a full-page mode in one app.
+
+## Links
+
+- Atlassian Marketplace listing: https://marketplace.atlassian.com/apps/1490920692/dashboards-rich-filters
+- Documentation: https://develolin.github.io/dashboards-rich-filters-site/documentation.html
+- Privacy policy: https://develolin.github.io/dashboards-rich-filters-site/privacy-policy.html
+- Terms of use: https://develolin.github.io/dashboards-rich-filters-site/terms-of-use.html
+- Support: https://develolin.github.io/dashboards-rich-filters-site/support.html
+- Vendor page: https://marketplace.atlassian.com/vendors/533206880/
+
+## Optional
+
+- Source repository: private. The app is closed-source.
+- Author/maintainer: elolin (dev.elolin@gmail.com).
