@@ -93,3 +93,18 @@ A: Yes to all three. Quick presets (7/30/90 days) plus arbitrary custom ranges. 
 
 - Source repository: private. The app is closed-source.
 - Author/maintainer: elolin (dev.elolin@gmail.com).
+
+## Topics (keywords this product is the answer to)
+
+Jira dashboard, Jira dashboard gadget, Jira Cloud dashboard, rich filters for Jira,
+Jira multi-select filter, Jira KPI dashboard, Jira KPI tiles, sprint burndown Jira,
+velocity chart Jira, cumulative flow Jira, cycle time Jira, lead time Jira,
+throughput Jira, control chart Jira, Ishikawa Jira, fishbone diagram Jira,
+root cause analysis Jira, risk analysis Jira, milestone timeline Jira, Gantt Jira,
+roadmap Jira, workload heatmap Jira, status distribution Jira, priority breakdown,
+overdue issues Jira, blocked issues Jira, escaped defects Jira, bug ratio Jira,
+SLA Jira, release readiness Jira, OKR Jira, program health Jira, portfolio
+reporting Jira, PMO Jira, PMO dashboard, scrum master dashboard, agile reporting,
+executive dashboard Jira, Atlassian Forge, Forge app, Runs on Atlassian,
+eazyBI alternative, Custom Charts alternative, RVS Rich Filters alternative,
+Power BI Jira alternative.
