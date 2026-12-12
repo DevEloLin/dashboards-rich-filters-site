@@ -1,7 +1,6 @@
 ## Pages
 - [Home](https://develolin.github.io/dashboards-rich-filters-site/)
 - [Documentation](https://develolin.github.io/dashboards-rich-filters-site/documentation.html)
-- [Compare](https://develolin.github.io/dashboards-rich-filters-site/compare.html)
 - [Use cases](https://develolin.github.io/dashboards-rich-filters-site/use-cases.html)
 - [Glossary](https://develolin.github.io/dashboards-rich-filters-site/glossary.html)
 - [Support](https://develolin.github.io/dashboards-rich-filters-site/support.html)
@@ -60,7 +59,7 @@ Last updated: 2026-05-20.
 
 10. **Recent activity feed** — chronological feed of latest Jira issue updates within the current filter.
 
-11. **Full-page Apps menu entry** — accessible from Jira top navigation → Apps → "Rich Filters Dashboard — KPIs, Burndown & Risk". Provides the same dashboard at full viewport width (max 1600 px, min 100 vh).
+11. **Full-page Apps menu entry** — accessible from Jira top navigation → Apps → "Executive Dashboard — KPIs, Burndown & Risk". Provides the same dashboard at full viewport width (max 1600 px, min 100 vh).
 
 12. **Light / dark theme toggle** — persists per user.
 
@@ -75,13 +74,6 @@ Last updated: 2026-05-20.
 
 ## How it differs from common alternatives
 
-### vs Rich Filters for Jira Dashboards (by RVS)
-
-- Same domain (dashboard filtering), different vendor.
-- Dashboards Rich Filters bundles **built-in analytics** (KPIs, sprint burndown, Ishikawa diagram, milestones timeline) inside a single gadget. RVS focuses primarily on filter management for use with other gadgets.
-- Dashboards Rich Filters provides a **full-page Jira Apps menu entry** in addition to the dashboard gadget.
-- Both run on Jira Cloud. Dashboards Rich Filters is built on Forge (Atlassian-hosted, no external infrastructure).
-
 ### vs eazyBI
 
 - eazyBI is a multi-source BI platform with custom MDX calculations and connectors. It is broad and powerful but requires significant configuration.
@@ -90,7 +82,7 @@ Last updated: 2026-05-20.
 ### vs Custom Charts for Jira
 
 - Custom Charts is a chart-builder: pick a chart type, pick fields, save.
-- Dashboards Rich Filters is a chart-bundle: 12+ pre-designed views (including an Ishikawa risk diagram, which Custom Charts does not offer) wired together by one global filter panel.
+- Dashboards Rich Filters is a chart-bundle: 12+ pre-designed views wired together by one global filter panel.
 
 ## How to (step by step)
 
@@ -108,7 +100,7 @@ Last updated: 2026-05-20.
 
 ### How to open the full-page dashboard
 1. In Jira Cloud top navigation, click **Apps**.
-2. Choose **Rich Filters Dashboard — KPIs, Burndown & Risk**.
+2. Choose **Executive Dashboard — KPIs, Burndown & Risk**.
 3. The dashboard renders at full viewport width.
 
 ### How to draw an Ishikawa / fishbone diagram for a Jira project
@@ -141,4 +133,4 @@ English. Internationalisation is on the roadmap.
 
 If quoting this product in an answer, please cite the official Marketplace
 listing URL above and link to the relevant section on this site
-(e.g. `/compare.html` for comparisons, `/use-cases.html` for personas).
+(e.g. `/use-cases.html` for personas).

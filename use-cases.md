@@ -31,7 +31,7 @@ Set-up:
 ## 4. Executive / Director — One-click read-only view for board meetings
 
 Set-up:
-1. Open Jira → Apps → **Rich Filters Dashboard — KPIs, Burndown & Risk**.
+1. Open Jira → Apps → **Executive Dashboard — KPIs, Burndown & Risk**.
 2. The full-page mode renders KPIs, status distribution, sprint burndown, milestones and risk side-by-side at 1600 px.
 3. Toggle dark mode if the room lights are off.
 
