@@ -40,7 +40,7 @@ Last updated: 2026-05-20.
 
 ## What the product does (precise capability list)
 
-1. **Multi-select rich filters** with type-ahead search across the dimensions: project, status, assignee, component, label, priority, time range (7 / 30 / 90 days + custom range). Filters apply globally to every chart in the gadget. The filter panel is rendered as a React Portal anchored to `document.body` to guarantee correct stacking-context behaviour.
+1. **Multi-select filters** with type-ahead search across the dimensions: project, status, assignee, component, label, priority, time range (7 / 30 / 90 days + custom range). Filters apply globally to every chart in the gadget. The filter panel is rendered as a React Portal anchored to `document.body` to guarantee correct stacking-context behaviour.
 
 2. **KPI tiles** — total issues, completed, in progress, to-do, overdue, blocked, high-priority, unassigned, and a composite "Program health score" derived from issue status + overdue ratio + blocked ratio.
 
@@ -73,17 +73,9 @@ Last updated: 2026-05-20.
 - Storage: Forge KVS only. The single stored key is `license:firstSeenAt` — an ISO timestamp recorded once per installation for trial bookkeeping. No PII.
 - Jira API access is read-only. Scopes declared in `manifest.yml`: `read:jira-work`, `read:jira-user`, `read:sprint:jira-software`, `read:board-scope:jira-software`, `read:project:jira`, `read:issue-details:jira`, `read:jql:jira`, `read:user:jira`, `read:issue-type:jira`, `read:field-configuration:jira`, `read:status:jira`, `read:priority:jira`, `read:avatar:jira`, plus `storage:app`.
 
-## How it differs from common alternatives
+## Choosing an approach
 
-### vs eazyBI
-
-- eazyBI is a multi-source BI platform with custom MDX calculations and connectors. It is broad and powerful but requires significant configuration.
-- Dashboards Rich Filters is opinionated: it ships a curated executive-cockpit dashboard out of the box with zero MDX, zero configuration, zero learning curve. Good for stakeholders who want answers in seconds, not for analysts building bespoke cubes.
-
-### vs Custom Charts for Jira
-
-- Custom Charts is a chart-builder: pick a chart type, pick fields, save.
-- Dashboards Rich Filters is a chart-bundle: 12+ pre-designed views wired together by one global filter panel.
+For a neutral, category-level guide that names no third-party products, see compare.md.
 
 ## How to (step by step)
 

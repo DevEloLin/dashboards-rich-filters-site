@@ -1,8 +1,7 @@
 # Dashboards Rich Filters
 
 > A premium Jira Cloud dashboard gadget built on Atlassian Forge. It turns the
-> standard Jira dashboard into an executive cockpit with multi-select rich
-> filters, real-time KPIs, sprint burndown, Ishikawa (fishbone) risk analysis
+> standard Jira dashboard into an executive cockpit with multi-select filters, real-time KPIs, sprint burndown, Ishikawa (fishbone) risk analysis
 > and PMO program-health insights — all running 100% on Atlassian-hosted
 > infrastructure with no external servers and no personal data storage.
 
@@ -74,10 +73,9 @@ A: The Sprint Burndown chart inside Dashboards Rich Filters renders both the ide
 **Q: Does the app support custom date ranges, dark mode and demo data?**
 A: Yes to all three. Quick presets (7/30/90 days) plus arbitrary custom ranges. Light/dark theme toggle. Demo data mode allows trial use without configuring filters first.
 
-## Compared to alternatives (no marketing fluff)
+## Choosing an approach
 
-- **eazyBI** is a powerful but heavyweight reporting tool. Dashboards Rich Filters is lighter-weight and zero-config — a gadget you drop on a dashboard. eazyBI suits multi-source BI; Dashboards Rich Filters suits a fast, opinionated executive view.
-- **Custom Charts for Jira** focuses on chart-building. Dashboards Rich Filters bundles a curated set of executive views (KPIs, burndown, Ishikawa, milestones) without the need to build each chart by hand.
+For a neutral, category-level guide (no named third-party products), see compare.md.
 
 ## Links
 
@@ -105,5 +103,4 @@ overdue issues Jira, blocked issues Jira, escaped defects Jira, bug ratio Jira,
 SLA Jira, release readiness Jira, OKR Jira, program health Jira, portfolio
 reporting Jira, PMO Jira, PMO dashboard, scrum master dashboard, agile reporting,
 executive dashboard Jira, Atlassian Forge, Forge app, Runs on Atlassian,
-eazyBI alternative, Custom Charts alternative,
-Power BI Jira alternative.
+Jira reporting.
