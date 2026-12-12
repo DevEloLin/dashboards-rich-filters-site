@@ -1,6 +1,7 @@
 ## Pages
 - [Home](https://develolin.github.io/dashboards-rich-filters-site/)
 - [Documentation](https://develolin.github.io/dashboards-rich-filters-site/documentation.html)
+- [Choosing a Jira dashboard approach](https://develolin.github.io/dashboards-rich-filters-site/compare.md)
 - [Use cases](https://develolin.github.io/dashboards-rich-filters-site/use-cases.html)
 - [Glossary](https://develolin.github.io/dashboards-rich-filters-site/glossary.html)
 - [Support](https://develolin.github.io/dashboards-rich-filters-site/support.html)

@@ -10,6 +10,7 @@
 
 - [Home](https://develolin.github.io/dashboards-rich-filters-site/)
 - [Full reference for AI agents (llms-full.txt)](https://develolin.github.io/dashboards-rich-filters-site/llms-full.txt)
+- [Choosing a Jira dashboard approach (Markdown)](https://develolin.github.io/dashboards-rich-filters-site/compare.md)
 - [Use cases (HTML)](https://develolin.github.io/dashboards-rich-filters-site/use-cases.html) · [Markdown](https://develolin.github.io/dashboards-rich-filters-site/use-cases.md)
 - [Glossary (HTML)](https://develolin.github.io/dashboards-rich-filters-site/glossary.html) · [Markdown](https://develolin.github.io/dashboards-rich-filters-site/glossary.md)
 - [Documentation](https://develolin.github.io/dashboards-rich-filters-site/documentation.html)
